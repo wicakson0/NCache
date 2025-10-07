@@ -1,0 +1,2 @@
+# NCache
+redis-like
